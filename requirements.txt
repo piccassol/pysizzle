@@ -1,0 +1,23 @@
+# Web framework
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+
+# HTTP client
+httpx>=0.26.0
+
+# Validation
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Async
+asyncio-throttle>=1.0.0
+
+# Redis (optional, for persistent queues)
+redis>=5.0.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Development
+pytest>=7.4.0
+pytest-asyncio>=0.23.0
